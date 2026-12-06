@@ -1,87 +1,22 @@
-<p align="center">
-  <sub>NGODING DENGAN TUJUAN · MEMBANGUN DENGAN TELITI</sub>
-</p>
+<img src="assets/header.svg" alt="Muhammad Dzia Ilhaqi, Web Developer. Curiosity begins where certainty ends." width="100%" />
 
-<h1 align="center">Halo, saya Muhammad Dzia Ilhaqi</h1>
+Mahasiswa Informatika di Telkom University asal Kabupaten Bandung, lulusan SMK Rekayasa Perangkat Lunak. Saya suka memahami masalah sampai ke akarnya sebelum memilih solusi.
 
-<p align="center">
-  <strong>Web Developer</strong> · Frontend &amp; CMS<br />
-  Mengubah ide menjadi antarmuka yang rapi dan aplikasi web yang praktis.
-</p>
+[Portofolio](https://byjia.site) · [LinkedIn](https://www.linkedin.com/in/dziailhaqi/) · [Instagram](https://www.instagram.com/ziaaa_fri/)
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3200&pause=1200&color=38BDF8&center=true&vCenter=true&width=560&height=42&lines=Astro+%C2%B7+Laravel+%C2%B7+Tailwind+CSS;Dari+antarmuka+responsif+sampai+CMS+kustom;Terus+belajar.+Terus+membangun." alt="Astro, Laravel, dan Tailwind CSS, dari antarmuka responsif sampai CMS kustom" />
-</p>
+<table>
+  <tr>
+    <td><a href="https://bumiputerasekuritas.co.id"><img src="assets/card-1.svg" alt="01 Bumiputera Sekuritas, Full Stack Developer. Company profile dengan CMS buatan sendiri. Laravel, Blade, Tailwind, PostgreSQL." width="440" /></a></td>
+    <td><a href="https://sekolahalamgaharu.sch.id"><img src="assets/card-2.svg" alt="02 Sekolah Alam Gaharu, Frontend Developer. Frontend website sekolah. JavaScript." width="440" /></a></td>
+  </tr>
+  <tr>
+    <td><a href="https://agenium.id"><img src="assets/card-3.svg" alt="03 Agenium, Frontend Developer. Landing page SaaS untuk agen LPG." width="440" /></a></td>
+    <td><a href="https://aka.byjia.site"><img src="assets/card-4.svg" alt="04 Tubes AKA, tugas besar berdua. Iteratif vs rekursif, lengkap dengan rumusnya. React, Vite, Chart.js, Web Worker." width="440" /></a></td>
+  </tr>
+</table>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/dziailhaqi/">
-    <img src="https://img.shields.io/badge/LinkedIn-Hubungi_saya-0F172A?style=for-the-badge&labelColor=0284C7" alt="Hubungi Dzia lewat LinkedIn" />
-  </a>
-  <a href="https://www.instagram.com/ziaaa_fri/">
-    <img src="https://img.shields.io/badge/Instagram-%40ziaaa__fri-0F172A?style=for-the-badge&labelColor=0284C7" alt="Instagram Dzia: ziaaa_fri" />
-  </a>
-</p>
+<sub>Kode sumber proyek di atas berstatus private.</sub>
 
-<p align="center">
-  <sub>Terbuka untuk kolaborasi, proyek freelance, dan peluang baru.</sub>
-</p>
+<img src="assets/stack.svg" alt="Teknologi. Bahasa: HTML, CSS, JavaScript, PHP, Go, C++, Python. Framework: React, Astro, Laravel, Tailwind CSS. Database: MySQL, PostgreSQL. Tools: Git, GitHub, VS Code." width="100%" />
 
----
-
-## Tentang saya
-
-Mahasiswa Informatika di Telkom University asal Kabupaten Bandung, berlatar belakang SMK Rekayasa Perangkat Lunak. Saya senang memahami masalah sampai ke akarnya sebelum memilih solusi, dan tertarik pada pengembangan web serta produk digital.
-
-Website pribadi: [byjia.site](https://byjia.site)
-
-## Proyek pilihan
-
-### Bumiputera Sekuritas · Website Company Profile dan CMS
-
-Website company profile dengan CMS buatan sendiri. Peran: **Full Stack Developer**.
-
-**Laravel · Blade · Tailwind CSS · PostgreSQL**
-
-[Buka situs →](https://bumiputerasekuritas.co.id)
-
-### Sekolah Alam Gaharu · Website Sekolah
-
-Frontend website sekolah. Peran: **Frontend Developer**.
-
-**JavaScript**
-
-[Buka situs →](https://sekolahalamgaharu.sch.id)
-
-### Agenium · Landing Page SaaS
-
-Landing page produk SaaS untuk agen LPG di DPC Hiswana Migas. Peran: **Frontend Developer**.
-
-[Buka situs →](https://agenium.id)
-
-### Tubes AKA · Pencocokan String Naif: Iteratif vs Rekursif
-
-Aplikasi web pembanding waktu eksekusi dan jumlah perbandingan karakter antara algoritma iteratif dan rekursif, lengkap dengan penurunan kompleksitasnya. Tugas besar Analisis Kompleksitas Algoritma, dikerjakan berdua.
-
-**React · Vite · Chart.js · Web Worker**
-
-[Buka situs →](https://aka.byjia.site)
-
-> Kode sumber proyek di atas berstatus private.
-
-## Teknologi
-
-| Area | Teknologi |
-| :--- | :--- |
-| **Bahasa** | <img src="https://skillicons.dev/icons?i=html,css,js,php,go,cpp,py&theme=dark" height="42" alt="HTML, CSS, JavaScript, PHP, Go, C++, Python" /><br />HTML · CSS · JavaScript · PHP · Go · C++ · Python |
-| **Framework dan styling** | <img src="https://skillicons.dev/icons?i=react,astro,laravel,tailwind&theme=dark" height="42" alt="React, Astro, Laravel, Tailwind CSS" /><br />React · Astro · Laravel · Tailwind CSS |
-| **Database** | <img src="https://skillicons.dev/icons?i=mysql,postgres&theme=dark" height="42" alt="MySQL, PostgreSQL" /><br />MySQL · PostgreSQL |
-| **Tools** | <img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" height="42" alt="Git, GitHub, Visual Studio Code" /><br />Git · GitHub · VS Code |
-
----
-
-<h3 align="center">Punya ide? Mari kita wujudkan.</h3>
-
-<p align="center">
-  Website, CMS, atau kolaborasi, saya senang mendengarnya.<br />
-  <a href="https://www.linkedin.com/in/dziailhaqi/"><strong>Mulai ngobrol ↗</strong></a>
-</p>
+<a href="https://www.linkedin.com/in/dziailhaqi/"><img src="assets/footer.svg" alt="Punya ide? Mari kita wujudkan. Website, CMS, kolaborasi. Hubungi lewat LinkedIn." width="100%" /></a>

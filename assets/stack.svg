@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="244" viewBox="0 0 900 244" role="img" aria-label="Teknologi: bahasa, framework, database, dan tools">
+<title>Teknologi: bahasa, framework, database, dan tools</title>
+<style>
+.serif{font-family:Georgia, 'Iowan Old Style', 'Palatino Linotype', serif} .mono{font-family:'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace}
+@keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}
+@keyframes dash{to{stroke-dashoffset:-26}}
+@keyframes draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+.cur{animation:blink 1.1s steps(1) infinite}
+.dash{animation:dash 1.6s linear infinite}
+.draw{stroke-dasharray:1;stroke-dashoffset:1;animation:draw 2.2s ease-out forwards}
+@media (prefers-reduced-motion:reduce){.cur,.dash,.draw{animation:none} .draw{stroke-dashoffset:0}}
+</style>
+<rect width="900" height="244" fill="#f3eee3"/>
+<rect x="0" y="0" width="900" height="4" fill="#1b1a17"/><text x="40" y="38" class="mono" font-size="13" letter-spacing="2" font-weight="700" fill="#b83c15">TEKNOLOGI</text><text x="40" y="76" class="mono" font-size="12" letter-spacing="1.5" font-weight="700" fill="#5b564b">BAHASA</text><text x="190" y="76" class="serif" font-size="18" fill="#1b1a17">HTML · CSS · JavaScript · PHP · Go · C++ · Python</text><line x1="40" y1="90" x2="860" y2="90" stroke="#cfc7b4"/><text x="40" y="120" class="mono" font-size="12" letter-spacing="1.5" font-weight="700" fill="#5b564b">FRAMEWORK</text><text x="190" y="120" class="serif" font-size="18" fill="#1b1a17">React · Astro · Laravel · Tailwind CSS</text><line x1="40" y1="134" x2="860" y2="134" stroke="#cfc7b4"/><text x="40" y="164" class="mono" font-size="12" letter-spacing="1.5" font-weight="700" fill="#5b564b">DATABASE</text><text x="190" y="164" class="serif" font-size="18" fill="#1b1a17">MySQL · PostgreSQL</text><line x1="40" y1="178" x2="860" y2="178" stroke="#cfc7b4"/><text x="40" y="208" class="mono" font-size="12" letter-spacing="1.5" font-weight="700" fill="#5b564b">TOOLS</text><text x="190" y="208" class="serif" font-size="18" fill="#1b1a17">Git · GitHub · VS Code</text><line x1="40" y1="222" x2="860" y2="222" stroke="#cfc7b4"/>
+</svg>
