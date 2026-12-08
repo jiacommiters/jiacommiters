@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="280" viewBox="0 0 900 280" role="img" aria-label="Muhammad Dzia Ilhaqi, Web Developer. Curiosity begins where certainty ends.">
+<title>Muhammad Dzia Ilhaqi, Web Developer. Curiosity begins where certainty ends.</title>
+<defs><linearGradient id="fade" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="1"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient><mask id="m"><rect width="900" height="280" fill="url(#fade)"/></mask>
+<pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#4A584F"/></pattern>
+</defs>
+<style>
+.serif{font-family:Georgia, 'Iowan Old Style', 'Palatino Linotype', serif} .mono{font-family:'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace}
+@keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}
+@keyframes pulse{0%{r:4;opacity:.9}100%{r:11;opacity:0}}
+.cur{animation:blink 1.1s steps(1) infinite}
+.pulse{animation:pulse 1.8s ease-out infinite}
+@media (prefers-reduced-motion:reduce){.cur,.pulse{animation:none}}
+</style>
+<rect width="900" height="280" rx="12" fill="#303B35"/>
+<rect width="900" height="280" fill="url(#dots)" mask="url(#m)"/>
+<text x="40" y="52" class="mono" font-size="13" letter-spacing="2" fill="#C5D1BE" font-weight="700">CATATAN / DZIA ILHAQI / WEB DEVELOPER</text>
+<text x="40" y="120" class="serif" font-size="54" font-weight="700" fill="#879B83">Muhammad</text>
+<text x="40" y="178" class="serif" font-size="54" font-weight="700" fill="#C5D1BE">Dzia Ilhaqi</text>
+<rect class="cur" x="372" y="140" width="14" height="42" fill="#C5D1BE"/>
+<text x="40" y="218" class="serif" font-size="18" font-style="italic" fill="#A6B89E">Curiosity begins where certainty ends.</text>
+<line x1="40" y1="236" x2="470" y2="236" stroke="#56655A"/>
+<text x="40" y="258" class="mono" font-size="12" fill="#A6B89E">Frontend · CMS · Informatika, Telkom University</text>
+<rect x="500" y="222" width="236" height="30" rx="15" fill="none" stroke="#56655A"/>
+<circle class="pulse" cx="519" cy="237" r="4" fill="#C5D1BE"/>
+<circle cx="519" cy="237" r="4" fill="#C5D1BE"/>
+<text x="534" y="241" class="mono" font-size="12" fill="#E9E5D8">terbuka untuk kolaborasi</text>
+</svg>
